@@ -1,0 +1,8 @@
+DAA Assignment 1 - search algorithms
+n       linear_us  binary_us  hash_us  sort_ms  hash_build_ms
+1000        9.393      1.230    0.215    0.072          1.313
+10000     142.155      1.177    0.215    1.126          3.288
+100000   1241.348      1.445    0.110   24.036         86.923
+1000000 10772.878      1.647    0.113  196.188       1786.170
+PASS: search results matched expected values at all four sizes.
+Note: timings are machine-dependent microbenchmarks, not service SLOs.
